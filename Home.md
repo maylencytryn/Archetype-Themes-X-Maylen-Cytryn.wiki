@@ -6,7 +6,8 @@ Welcome to the Archetype Themes x Maylen Cytryn wiki!
 - How does one delegate? Outline your steps to successful delegation tactics. <<a href="https://github.com/maylencytryn/Archetype-Themes-X-Maylen-Cytryn/wiki/2.-How-does-one-delegate%3F-Outline-your-steps-to-successful-delegation-tactics.">link</a>>
 
 <h3>DELIVERABLE SCENARIOS CONT'D</h3>
-Thoughts on how to implement structures for internal and external projects: 
+
+_Thoughts on how to implement structures for internal and external projects: _
 - Develop KPIs for the team to be implemented across the board for next year <link>
 - Protect Thomas's time by developing communication guidelines
 - Explore implementing a new project management tool
