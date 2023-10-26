@@ -11,5 +11,4 @@ _During my interview with Danielle, I asked her what were the main priorities fo
 <br>_Thoughts on how to implement structures for internal and external projects:_
 - Develop KPIs for the team to be implemented across the board for next year <<a href="https://github.com/maylencytryn/Archetype-Themes-X-Maylen-Cytryn/wiki/Develop-KPIs-for-the-team-to-be-implemented-across-the-board-for-next-year">link</a>>
 - Protect Thomas's time by developing communication guidelines <<a href="https://github.com/maylencytryn/Archetype-Themes-X-Maylen-Cytryn/wiki/Protect-Thomas's-time-by-developing-communication-guidelines">link</a>>
-- Explore the implementation of a new project management tool
-
+- Explore the implementation of a new project & team management tool <<a href="https://github.com/maylencytryn/Archetype-Themes-X-Maylen-Cytryn/wiki/Explore-the-implementation-of-a-new-project-&-team-management-tool">link</a>>
