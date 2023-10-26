@@ -8,3 +8,5 @@
 	- What internal objectives do we need to take that strategic position?
 - Step 4: What do we need to measure?
 	- Which KPIs can we measure to know whether we are on track to reach our objectives? 
+
+_Return to <a href="https://github.com/maylencytryn/Archetype-Themes-X-Maylen-Cytryn/blob/main/README.md#archetype-themes-x-maylen-cytryn">Archetype-Themes-X-Maylen-Cytryn</a>_
