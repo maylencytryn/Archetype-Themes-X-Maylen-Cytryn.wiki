@@ -7,7 +7,7 @@ Welcome to the Archetype Themes x Maylen Cytryn wiki!
 
 <h3>DELIVERABLE SCENARIOS CONT'D</h3>
 
-_Thoughts on how to implement structures for internal and external projects: _
+_Thoughts on how to implement structures for internal and external projects:_
 - Develop KPIs for the team to be implemented across the board for next year <link>
 - Protect Thomas's time by developing communication guidelines
 - Explore implementing a new project management tool
