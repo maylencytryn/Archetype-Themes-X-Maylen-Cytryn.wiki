@@ -12,3 +12,5 @@ During my interview with Danielle, I asked her what were the main priorities for
 - Develop KPIs for the team to be implemented across the board for next year <a href="https://github.com/maylencytryn/Archetype-Themes-X-Maylen-Cytryn/wiki/Develop-KPIs-for-the-team-to-be-implemented-across-the-board-for-next-year">here</a>
 - Protect Thomas's time by developing communication guidelines <a href="https://github.com/maylencytryn/Archetype-Themes-X-Maylen-Cytryn/wiki/Protect-Thomas's-time-by-developing-communication-guidelines">here</a>
 - Explore the implementation of a new project & team management tool <a href="https://github.com/maylencytryn/Archetype-Themes-X-Maylen-Cytryn/wiki/Explore-the-implementation-of-a-new-project-&-team-management-tool">here</a>
+
+_Return to <a href="https://github.com/maylencytryn/Archetype-Themes-X-Maylen-Cytryn/blob/main/README.md#archetype-themes-x-maylen-cytryn">Archetype-Themes-X-Maylen-Cytryn</a>_
