@@ -1,8 +1,9 @@
 Welcome to the Archetype Themes x Maylen Cytryn wiki!
 
-Outline (in detail) How an Executive Assistant can bring calm to a Leader and improve their mental well-being. <link>
-How does one delegate? Outline your steps to successful delegation tactics. <link>
+Outline (in detail) How an Executive Assistant can bring calm to a Leader and improve their mental well-being. <<a href="https://github.com/maylencytryn/Archetype-Themes-X-Maylen-Cytryn/wiki/1.-Outline-(in-detail)-How-an-Executive-Assistant-can-bring-calm-to-a-Leader-and-improve-their-mental-well%E2%80%90being.">link</a>>
+<br>How does one delegate? Outline your steps to successful delegation tactics. <<a href="https://github.com/maylencytryn/Archetype-Themes-X-Maylen-Cytryn/wiki/2.-How-does-one-delegate%3F-Outline-your-steps-to-successful-delegation-tactics.">link</a>>
 
 Thoughts on how to implement structures for internal and external projects: 
 - Develop KPIs for the team to be implemented across the board for next year <link>
-- 
+- Protect Thomas's time by developing communication guidelines
+- Explore implementing a new project management tool
