@@ -6,7 +6,7 @@ Welcome to the Archetype Themes x Maylen Cytryn wiki!
 - How does one delegate? Outline your steps to successful delegation tactics. <<a href="https://github.com/maylencytryn/Archetype-Themes-X-Maylen-Cytryn/wiki/2.-How-does-one-delegate%3F-Outline-your-steps-to-successful-delegation-tactics.">link</a>>
 
 <h3>DELIVERABLE SCENARIOS CONT'D</h3>
-_During my interview with Danielle, I asked her what were the main priorities for someone coming into this role. She outlined the first two themes below. Based on the job description, I added the final theme. These thoughts are based off of what I know about the organization and the industry but are very flexible based on the company's current needs, priorities, and goals._
+_During my interview with Danielle, I asked her what were the main priorities for someone coming into this role. She outlined the first two themes below. Based on the job description, I added the final theme. These thoughts are based off of what I know about the organization and the industry but are very flexible based on the company's current needs, priorities, and goals_.
 
 <br>_Thoughts on how to implement structures for internal and external projects:_
 - Develop KPIs for the team to be implemented across the board for next year <<a href="https://github.com/maylencytryn/Archetype-Themes-X-Maylen-Cytryn/wiki/Develop-KPIs-for-the-team-to-be-implemented-across-the-board-for-next-year">link</a>>
